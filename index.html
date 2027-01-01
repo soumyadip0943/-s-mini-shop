@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soumyadip | DeskShop</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header class="soumyadip-header">
+        <div class="soumyadip-container soumyadip-navigation">
+            <a href="#soumyadip-main" class="soumyadip-brand">
+                Desk<span class="soumyadip-accent">Shop.</span>
+            </a>
+
+            <a href="#soumyadip-cart" class="soumyadip-cart-link">
+                Cart <span id="soumyadip-count">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main id="soumyadip-main" class="soumyadip-container">
+
+        <section class="soumyadip-heading">
+            <h1>Desk <span>Essentials.</span></h1>
+            <p>Explore products designed for your everyday workspace.</p>
+        </section>
+
+        <div class="soumyadip-shop-layout">
+
+            <section class="soumyadip-catalogue">
+
+                <div class="soumyadip-catalogue-heading">
+                    <div>
+                        <h2>Products</h2>
+                        <p id="soumyadip-product-count"></p>
+                    </div>
+
+                    <select id="soumyadip-category" aria-label="Product category">
+                        <option value="all">All Products</option>
+                        <option value="Stationery">Stationery</option>
+                        <option value="Desk Accessories">Desk Accessories</option>
+                    </select>
+                </div>
+
+                <div id="soumyadip-products" class="soumyadip-products"></div>
+
+            </section>
+
+            <section id="soumyadip-cart" class="soumyadip-cart">
+
+                <h2>Your Cart</h2>
+
+                <p id="soumyadip-cart-summary">0 items</p>
+
+                <div id="soumyadip-empty" class="soumyadip-empty">
+                    <p>Your cart is empty.</p>
+                    <span>Add products to get started.</span>
+                </div>
+
+                <div id="soumyadip-table-wrap" class="soumyadip-table-wrap" hidden>
+
+                    <table class="soumyadip-cart-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Product</th>
+                                <th scope="col">Quantity</th>
+                                <th scope="col">Total</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="soumyadip-cart-items"></tbody>
+                    </table>
+
+                </div>
+
+                <div class="soumyadip-totals">
+
+                    <div>
+                        <span>Subtotal</span>
+                        <strong id="soumyadip-subtotal">₹0</strong>
+                    </div>
+
+                    <div>
+                        <span>Delivery</span>
+                        <strong id="soumyadip-delivery">₹0</strong>
+                    </div>
+
+                    <div class="soumyadip-grand-total">
+                        <span>Grand Total</span>
+                        <strong id="soumyadip-total">₹0</strong>
+                    </div>
+
+                </div>
+
+                <p class="soumyadip-delivery-note">
+                    Free delivery on orders of ₹500 or more.
+                </p>
+
+                <button id="soumyadip-checkout"
+                        class="soumyadip-button soumyadip-primary"
+                        type="button"
+                        disabled>
+                    Checkout Preview
+                </button>
+
+                <button id="soumyadip-clear"
+                        class="soumyadip-clear"
+                        type="button"
+                        disabled>
+                    Clear Cart
+                </button>
+
+                <p id="soumyadip-storage" class="soumyadip-storage">
+                    Your cart is saved in this browser.
+                </p>
+
+            </section>
+
+        </div>
+
+        <p id="soumyadip-status"
+           class="soumyadip-status"
+           role="status"
+           aria-live="polite"></p>
+
+    </main>
+
+    <dialog id="soumyadip-dialog"
+            class="soumyadip-dialog"
+            aria-labelledby="soumyadip-dialog-title">
+
+        <div class="soumyadip-dialog-top">
+
+            <h2 id="soumyadip-dialog-title">Order Summary</h2>
+
+            <button id="soumyadip-close"
+                    class="soumyadip-close"
+                    type="button"
+                    aria-label="Close checkout preview">
+                &times;
+            </button>
+
+        </div>
+
+        <p class="soumyadip-demo-note">
+            This is a demonstration. No real order or payment is processed.
+        </p>
+
+        <ul id="soumyadip-order-list" class="soumyadip-order-list"></ul>
+
+        <div class="soumyadip-totals">
+
+            <div>
+                <span>Subtotal</span>
+                <strong id="soumyadip-order-subtotal">₹0</strong>
+            </div>
+
+            <div>
+                <span>Delivery</span>
+                <strong id="soumyadip-order-delivery">₹0</strong>
+            </div>
+
+            <div class="soumyadip-grand-total">
+                <span>Total</span>
+                <strong id="soumyadip-order-total">₹0</strong>
+            </div>
+
+        </div>
+
+        <button id="soumyadip-continue"
+                class="soumyadip-button soumyadip-primary"
+                type="button">
+            Continue Shopping
+        </button>
+
+    </dialog>
+
+    <footer class="soumyadip-footer">
+        
+    </footer>
+
+</body>
+</html>
